@@ -1,0 +1,24 @@
+[project]
+name = "project-hello-world-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "Sergio Eliot Rodriguez Wong" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+    "langchain>=1.6.0",
+    "langchain-core>=1.9.4",
+    "langchain-openai>=1.8.8",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+project-hello-world-1 = "project_hello_world_1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
